@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ghoshjotirmoy52-sys.github.io/sitemap.xml

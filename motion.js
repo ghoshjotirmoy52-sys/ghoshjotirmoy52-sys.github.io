@@ -12,5 +12,6 @@ const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecti
 document.querySelectorAll('section,.station,.split,.campus').forEach(n=>{n.classList.add('reveal');io.observe(n)})
 document.addEventListener('click',e=>{
 let a=e.target.closest('a')
-if(a&&a.getAttribute('href').startsWith('#')&&document.querySelector(a.hash))document.querySelector(a.hash).animate([{opacity:.45,transform:'translateY(15px)'},{opacity:1,transform:'none'}],{duration:matchMedia('(prefers-reduced-motion: reduce)').matches?0:520})
+if(a&&!['#education','#projects','#jack'].includes(a.hash)&&a.getAttribute('href').startsWith('#')&&document.querySelector(a.hash))document.querySelector(a.hash).animate([{opacity:.45,transform:'translateY(15px)'},{opacity:1,transform:'none'}],{duration:matchMedia('(prefers-reduced-motion: reduce)').matches?0:520})
 })
+
